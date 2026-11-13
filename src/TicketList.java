@@ -16,7 +16,7 @@ public class TicketList {
 
         Node newNode = new Node(t);
 
-        if (head == null){  // if head is null then first element become head
+        if (head == null){  // if head is null, newNode = head
             head = newNode;
             return;
         }
@@ -45,7 +45,7 @@ public class TicketList {
         while (currNode != null && currNode.ticket.getTicketID() != id){
             prev = currNode;
             currNode = currNode.next;
-        }
+        }// if the ticket not found
         if (currNode == null){
             System.out.println("The ticket was not found!");
         }else { // connect prev to next node
@@ -53,7 +53,7 @@ public class TicketList {
             prev.next = currNode.next;
         }
     }
-    // searches for a ticket
+    // search for a ticket
     public Ticket findTicket(int id){
         Node currNode = head;
         // search until id matches
