@@ -49,7 +49,7 @@ public class TicketList {
         if (currNode == null){
             System.out.println("The ticket was not found!");
         }else { // connect prev to next node
-            System.out.println("The ticket: " + id + " removed.");
+            System.out.println("The ticket: " + id + " removed successfully.");
             prev.next = currNode.next;
         }
     }
