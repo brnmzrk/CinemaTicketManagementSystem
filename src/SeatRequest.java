@@ -1,3 +1,5 @@
+import java.util.Date;
+
 public class SeatRequest {
     int customerID;
     String movieName;
