@@ -15,6 +15,7 @@ public class TicketList {
     public void addTicket(Ticket t) {
 
         Node newNode = new Node(t);
+        System.out.println("Added: " + t);
 
         if (head == null){  // if head is null, newNode = head
             head = newNode;
@@ -91,12 +92,15 @@ public class TicketList {
         ticket1.addTicket(new Ticket("Ege Ubay","Recep İvedik 6","A16","20.00",321223));
         ticket1.addTicket(new Ticket("Can Demir","Recep İvedik 5","A17","19.00",321224));
         ticket1.addTicket(new Ticket("Tunahan Akyol","Recep İvedik 4","A18","18.00",321225));
+        System.out.println();
 
         // removing 1 ticket
         ticket1.removeTicket(321222);
+        System.out.println();
 
         // finding the ticket
         ticket1.findTicket(321221);
+        System.out.println();
 
         // print the final list
         ticket1.printList();
