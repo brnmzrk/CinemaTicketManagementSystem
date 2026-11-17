@@ -15,7 +15,7 @@ public class TicketList {
     public void addTicket(Ticket t) {
 
         Node newNode = new Node(t);
-        System.out.println("Added: " + t);
+        System.out.println("Added Ticket: " + t);
 
         if (head == null){  // if head is null, newNode = head
             head = newNode;
@@ -81,6 +81,27 @@ public class TicketList {
             currNode = currNode.next;
         }
         System.out.println();
+    }
+    public void sortTicketsByShowTime(){
+        if (head == null || head.next == null){
+            return;
+        }
+        boolean swap;
+        do {
+            swap = false;
+            Node curr = head;
+            while (curr.next != null){
+                if (curr.ticket.getShowTime().compareTo(curr.next.ticket.getShowTime()) > 0){
+
+                    Ticket temp = curr.ticket;
+                    curr.ticket = curr.next.ticket;
+                    curr.next.ticket = temp;
+                    swap = true;
+                }
+                curr = curr.next;
+            }
+
+        }while (swap);
     }
     public static void main(String[] args){
 

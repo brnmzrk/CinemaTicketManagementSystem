@@ -16,7 +16,7 @@ public class SeatQueue {
     // add a new queue
     public void enqueue(SeatRequest request){
         Node temp = new Node(request);
-        System.out.println("Added: " + request);
+        System.out.println("Added Seat Requeset: " + request);
 
         // if queue is null, then temp will be first queue
         if (front == null){
