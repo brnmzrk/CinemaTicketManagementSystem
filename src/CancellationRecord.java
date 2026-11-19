@@ -1,16 +1,19 @@
 import java.util.Date;
 
 public class CancellationRecord {
+    // variables
     int ticketId;
     String customerName;
     long cancellationTime;
 
+    // constructor
     public CancellationRecord(String customerName, int ticketId) {
         this.customerName = customerName;
         this.ticketId = ticketId;
         this.cancellationTime = System.currentTimeMillis();
     }
 
+    // getters and setters
     public long getCancellationTime() {
         return cancellationTime;
     }
@@ -36,6 +39,7 @@ public class CancellationRecord {
     }
 
     @Override
+    // toString method
     public String toString(){
         Date date = new Date(cancellationTime);
         return "Ticket ID: " + ticketId + " | " +
