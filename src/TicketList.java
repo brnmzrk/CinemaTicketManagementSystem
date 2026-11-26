@@ -103,6 +103,29 @@ public class TicketList {
 
         }while (swap);
     }
+
+    // count the tickets in the list
+    public int size(){
+        int count = 0;
+        Node curr = head;
+        while (curr != null){
+            count++;
+            curr = curr.next;
+        }
+        return count;
+    }
+
+
+    public Ticket[] toArray(){
+        Ticket[] arr = new Ticket[size()];
+        Node curr = head;
+        int i = 0;
+        while (curr != null){
+            arr[i++] = curr.ticket;
+            curr = curr.next;
+        }
+        return arr;
+    }
     public static void main(String[] args){
 
         TicketList ticket1 = new TicketList();

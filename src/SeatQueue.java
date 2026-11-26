@@ -67,6 +67,27 @@ public class SeatQueue {
             temp = temp.next;
         }
     }
+
+    // look at the front
+    public SeatRequest peek(){
+        if (front == null){
+            return null;
+        }
+        return front.request;
+    }
+
+
+    public SeatRequest[] toArray(){
+        SeatRequest[] arr = new SeatRequest[count];
+        Node temp = front;
+        int i = 0;
+        while (temp != null){
+            arr[i++] = temp.request;
+            temp = temp.next;
+        }
+        return arr;
+    }
+
     public static void main(String[] args) {
         SeatQueue queue = new SeatQueue();
 

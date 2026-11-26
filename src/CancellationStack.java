@@ -63,6 +63,27 @@ public class CancellationStack {
         }
     }
 
+    // count the records in the stack
+    public int size(){
+        int count = 0;
+        Node temp = top;
+        while (temp != null){
+            count++;
+            temp = temp.next;
+        }
+        return count;
+    }
+
+    public CancellationRecord[] toArray(){
+        CancellationRecord[] arr = new CancellationRecord[size()];
+        Node temp = top;
+        int i = 0;
+        while (temp != null){
+            arr[i++] = temp.data;
+            temp = temp.next;
+        }
+        return arr;
+    }
     public static void main(String[] args) {
         CancellationStack stack1 = new CancellationStack();
 

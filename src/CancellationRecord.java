@@ -13,6 +13,18 @@ public class CancellationRecord {
         this.cancellationTime = System.currentTimeMillis();
     }
 
+    // keep the cancelled ticket
+    Ticket ticket;
+
+    public CancellationRecord(Ticket ticket) {
+        this(ticket.getCustomerName(), ticket.getTicketID());
+        this.ticket = ticket;
+    }
+
+    public Ticket getTicket() {
+        return ticket;
+    }
+
     // getters and setters
     public long getCancellationTime() {
         return cancellationTime;
