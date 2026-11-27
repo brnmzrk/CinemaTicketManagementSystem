@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="79d5c1da-8a16-4ab8-bd33-b64040d2f331" name="Changes" comment="adding Test Senario's Demos">
+      <change afterPath="$PROJECT_DIR$/posters/dune.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/posters/inception.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/posters/interstellar.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/posters/oppenheimer.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/posters/recep.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/TicketList.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/TicketList.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="MIXED" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;brnmzrk&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/brnmzrk/CinemaTicketManagementSystem.git&quot;,
+    &quot;accountId&quot;: &quot;1e159062-0005-49b0-85e1-0e9ee3683866&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3M5lCgOl6OeHtZXJjAM5gJ23KTJ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CancellationStack.executor": "Run",
+    "Application.CinemaGUI.executor": "Run",
+    "Application.CinemaSystem.executor": "Run",
+    "Application.CinemaWebServer.executor": "Run",
+    "Application.SeatQueue.executor": "Run",
+    "Application.TicketList.executor": "Run",
+    "Application.TicketListDemo.executor": "Run",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "UI_DESIGNER_EDITOR_MODE.PaletteManager.SHOW": "false",
+    "UI_DESIGNER_EDITOR_MODE.UIDesignerToolWindowManager.WIDTH": "404",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/baran/IdeaProjects/CinemaTicketManagementSystem",
+    "onboarding.tips.debug.path": "C:/Users/baran/IdeaProjects/CinemaTicketManagementSystem/src/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "vcs.Git"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\baran\IdeaProjects\CinemaTicketManagementSystem\posters" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="79d5c1da-8a16-4ab8-bd33-b64040d2f331" name="Changes" comment="" />
+      <created>1794648183999</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794648183999</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Task 2: Seat Waiting Queue implemented">
+      <option name="closed" value="true" />
+      <created>1794775728691</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794775728691</updated>
+    </task>
+    <task id="LOCAL-00002" summary="I added the &quot;Date&quot; library.">
+      <option name="closed" value="true" />
+      <created>1794847873661</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794847873661</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Date library">
+      <option name="closed" value="true" />
+      <created>1794847930151</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794847930151</updated>
+    </task>
+    <task id="LOCAL-00004" summary="I added the &quot;Date&quot; library for right time.">
+      <option name="closed" value="true" />
+      <created>1794848032741</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794848032741</updated>
+    </task>
+    <task id="LOCAL-00005" summary="making some adjustments and adding comments">
+      <option name="closed" value="true" />
+      <created>1794852806406</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794852806406</updated>
+    </task>
+    <task id="LOCAL-00006" summary="some adjustments and adding sort method.">
+      <option name="closed" value="true" />
+      <created>1794928242385</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1794928242385</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Task 3: Cancelled Ticket Stack completed">
+      <option name="closed" value="true" />
+      <created>1795016491923</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795016491923</updated>
+    </task>
+    <task id="LOCAL-00008" summary="add comments">
+      <option name="closed" value="true" />
+      <created>1795113686796</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795113686796</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Task 4: Integrated Cinema Management System completed">
+      <option name="closed" value="true" />
+      <created>1795197876910</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1795197876910</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Fix CinemaSystem ticket IDs and add helper methods">
+      <option name="closed" value="true" />
+      <created>1795688870415</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1795688870415</updated>
+    </task>
+    <task id="LOCAL-00011" summary="adding Test Senario's Demos">
+      <option name="closed" value="true" />
+      <created>1795711994256</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1795711994256</updated>
+    </task>
+    <task id="LOCAL-00012" summary="adding Test Senario's Demos">
+      <option name="closed" value="true" />
+      <created>1795713041534</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1795713041534</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Task 2: Seat Waiting Queue implemented" />
+    <MESSAGE value="I added the &quot;Date&quot; library." />
+    <MESSAGE value="Date library" />
+    <MESSAGE value="I added the &quot;Date&quot; library for right time." />
+    <MESSAGE value="making some adjustments and adding comments" />
+    <MESSAGE value="some adjustments and adding sort method." />
+    <MESSAGE value="Task 3: Cancelled Ticket Stack completed" />
+    <MESSAGE value="add comments" />
+    <MESSAGE value="Task 4: Integrated Cinema Management System completed" />
+    <MESSAGE value="Fix CinemaSystem ticket IDs and add helper methods" />
+    <MESSAGE value="adding Test Senario's Demos" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding Test Senario's Demos" />
+  </component>
+</project>

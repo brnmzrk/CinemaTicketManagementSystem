@@ -114,8 +114,6 @@ public class TicketList {
         }
         return count;
     }
-
-
     public Ticket[] toArray(){
         Ticket[] arr = new Ticket[size()];
         Node curr = head;
